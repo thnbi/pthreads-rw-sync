@@ -1,5 +1,5 @@
 CC      ?= gcc
-CFLAGS  ?= -std=c11 -Wall -Wextra -Wpedantic -O2 -pthread -Isrc
+CFLAGS  ?= -std=gnu11 -Wall -Wextra -Wpedantic -O2 -pthread -Isrc
 LDFLAGS ?= -pthread
 TARGET  := threads_sync
 SRC     := $(wildcard src/*.c)
