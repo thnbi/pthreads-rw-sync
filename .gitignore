@@ -1,0 +1,4 @@
+CLAUDE.md
+build/
+*.o
+threads_sync
